@@ -1,0 +1,73 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1.sif to /home/runner/work/001778/001778/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/001778/001778/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-21T20:30:22+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-21T20:30:22+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3: dandi validate (streaming) of Dandiset 001778 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001778 --output ./derivatives bash './code/run.sh' '.' '001778' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001778/draft/dandiset.yaml?versionId=xV.haOLnQdjGD3O36YBf3V72VnRwJQu.'"...
+2026-12-21T20:30:22+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.3.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001778 from its S3 manifest ===
+run_steps.py count-streamed: UnstreamableAssetsError: 24 assets have no blob on S3, so they cannot be streamed: ['multiplane-ophys_755252_2025-01-07_11-58-18_processed_         2025-10-10_07-44-06.nwb.zarr', 'multiplane-ophys_755252_2025-01-08_13-57-01_processed_         2025-10-10_06-38-49.nwb.zarr', 'multiplane-ophys_755252_2025-01-13_09-33-41_processed_         2025-10-10_06-39-53.nwb.zarr', 'multiplane-ophys_755252_2025-01-14_12-09-40_processed_         2025-09-05_21-16-25.nwb.zarr', 'multiplane-ophys_767018_2025-02-14_13-49-52_processed_         2025-09-08_04-05-02.nwb.zarr', 'multiplane-ophys_767018_2025-02-17_12-20-01_processed_         2025-09-08_04-07-43.nwb.zarr', 'multiplane-ophys_767018_2025-02-18_12-28-32_processed_         2025-09-08_04-39-08.nwb.zarr', 'multiplane-ophys_767018_2025-02-19_14-02-36_processed_         2025-09-08_04-57-26.nwb.zarr', 'multiplane-ophys_767022_2025-02-27_09-19-01_processed_         2025-09-06_08-45-35.nwb.zarr', 'multiplane-ophys_767022_2025-03-04_08-55-07_processed_         2025-09-06_07-56-20.nwb.zarr', 'multiplane-ophys_767022_2025-03-05_09-15-47_processed_         2025-09-06_08-26-07.nwb.zarr', 'multiplane-ophys_767022_2025-03-06_09-17-27_processed_         2025-09-06_09-56-18.nwb.zarr', 'multiplane-ophys_782149_2025-05-02_10-55-09_processed_         2025-09-12_08-26-56.nwb.zarr', 'multiplane-ophys_782149_2025-05-05_11-39-29_processed_         2025-09-12_07-52-58.nwb.zarr', 'multiplane-ophys_782149_2025-05-06_09-18-12_processed_         2025-09-12_08-26-28.nwb.zarr', 'multiplane-ophys_782149_2025-05-07_09-10-44_processed_         2025-09-12_08-33-50.nwb.zarr', 'multiplane-ophys_788406_2025-07-25_11-13-57_processed_         2025-10-01_03-37-17.nwb.zarr', 'multiplane-ophys_788406_2025-07-23_12-31-02_processed_         2025-10-01_03-59-42.nwb.zarr', 'multiplane-ophys_788406_2025-07-28_12-22-00_processed_         2025-10-01_04-27-40.nwb.zarr', 'multiplane-ophys_788406_2025-07-29_10-20-34_processed_         2025-10-01_05-25-39.nwb.zarr', 'multiplane-ophys_790322_2025-08-02_12-29-52_processed_         2025-09-30_22-47-19.nwb.zarr', 'multiplane-ophys_790322_2025-07-12_10-41-51_processed_         2025-10-06_23-30-36.nwb.zarr', 'multiplane-ophys_790322_2025-08-05_08-54-42_processed_         2025-09-30_23-08-06.nwb.zarr', 'multiplane-ophys_790322_2025-08-06_09-43-14_processed_         2025-09-30_23-47-53.nwb.zarr']
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(error): /home/runner/work/001778/001778/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+action summary:
+  get (notneeded: 5)
+  run (error: 1)
+2026-12-21T20:30:27+0000 [INFO    ] con-duct: Summary:
+Exit Code: 1
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3: dandi validate (streaming) of Dandiset 001778 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001778 --output ./derivatives bash './code/run.sh' '.' '001778' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001778/draft/dandiset.yaml?versionId=xV.haOLnQdjGD3O36YBf3V72VnRwJQu.'
+Log files location: ./logs/duct_
+Wall Clock Time: 4.900 sec
+Memory Peak Usage (RSS): 578.5 MB
+Memory Average Usage (RSS): 179.6 MB
+Virtual Memory Peak Usage (VSZ): 4.9 GB
+Virtual Memory Average Usage (VSZ): 2.3 GB
+Memory Peak Percentage: 3.20%
+Memory Average Percentage: 0.90%
+CPU Peak Usage: 415.90%
+Average CPU Usage: 109.00%
+
